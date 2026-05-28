@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Country Trademark Database System",
+  "description": "Professional multi-country automatic trademark certificate generator and encrypted database platform with cyber-security inspired dashboard controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
